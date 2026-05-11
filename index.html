@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ubumwe Hotel</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f5f5f5;
+      color:#333;
+    }
+
+    /* HEADER */
+
+    header{
+      width:100%;
+      padding:20px 80px;
+      background:#0b1d26;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:fixed;
+      top:0;
+      z-index:1000;
+    }
+
+    .logo{
+      color:gold;
+      font-size:32px;
+      font-weight:bold;
+      letter-spacing:3px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:25px;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:gold;
+    }
+
+    /* HERO SECTION */
+
+    .hero{
+      width:100%;
+      height:100vh;
+
+      background:
+      linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url("hotel-bg.jpg");
+
+      background-size:cover;
+      background-position:center;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content{
+      max-width:800px;
+    }
+
+    .hero h1{
+      font-size:80px;
+      color:gold;
+      margin-bottom:20px;
+      text-shadow:2px 2px 10px black;
+    }
+
+    .hero p{
+      font-size:28px;
+      line-height:1.7;
+      margin-bottom:35px;
+    }
+
+    .hero button{
+      padding:15px 40px;
+      border:none;
+      border-radius:50px;
+      background:gold;
+      color:black;
+      font-size:20px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.4s;
+    }
+
+    .hero button:hover{
+      background:white;
+      transform:scale(1.05);
+    }
+
+    /* ABOUT */
+
+    .about{
+      padding:100px 80px;
+      text-align:center;
+      background:white;
+    }
+
+    .about h2{
+      font-size:45px;
+      margin-bottom:20px;
+      color:#0b1d26;
+    }
+
+    .about p{
+      font-size:20px;
+      line-height:1.8;
+      max-width:900px;
+      margin:auto;
+    }
+
+
+    .services{
+      padding:100px 80px;
+      background:white;
+      text-align:center;
+    }
+
+    .services h2{
+      font-size:45px;
+      margin-bottom:50px;
+      color:#0b1d26;
+    }
+
+    .service-boxes{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:30px;
+    }
+
+    .box{
+      background:#0b1d26;
+      color:white;
+      padding:40px;
+      width:280px;
+      border-radius:20px;
+      transition:0.4s;
+    }
+
+    .box:hover{
+      transform:translateY(-10px);
+      background:gold;
+      color:black;
+    }
+
+    .box h3{
+      margin-bottom:20px;
+      font-size:28px;
+    }
+
+    .box p{
+      line-height:1.7;
+    }
+
+    /* FOOTER */
+
+    footer{
+      background:#0b1d26;
+      color:white;
+      text-align:center;
+      padding:30px;
+      font-size:18px;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:768px){
+
+      header{
+        flex-direction:column;
+        padding:20px;
+      }
+
+      nav{
+        margin-top:15px;
+      }
+
+      .hero h1{
+        font-size:45px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+
+      .about,
+      .gallery,
+      .services{
+        padding:60px 20px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+           <img src="demo.png" class="emo" hight="200px" width="200px"/>
+       <div class="logo">UBUMWE HOTEL</div>
+    <nav>
+      <a href="homepage.html">HOME PAGE</a>
+      <a href="ABOUTUS.html">ABOUTUS</a>
+      <a href="REGISTER.html">REGISTER</a>
+      <a href="CONTACTUS.html">CONTACTUS</a>
+    </nav>
+
+  </header>
+
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>Welcome To Ubumwe Hotel</h1>
+
+      <p>
+        Experience luxury, comfort and unforgettable hospitality
+        in the heart of the city.
+      </p>
+
+      <button>Book Your Stay</button>
+
+    </div>
+
+  </section>
+
+
+  <section class="about">
+
+    <h2>About Ubumwe Hotel</h2>
+
+    <p>
+      Ubumwe Hotel offers world-class hospitality with luxury rooms,
+      delicious food, swimming pools, conference halls and professional
+      customer service to make every guest feel at home.
+    </p>
+
+  </section>
+
+  <section class="services">
+
+    <h2>Our Services</h2>
+
+    <div class="service-boxes">
+
+      <div class="box">
+        <h3>Luxury Rooms</h3>
+        <p>Modern and comfortable rooms with amazing views.</p>
+      </div>
+
+      <div class="box">
+        <h3>Restaurant</h3>
+        <p>Delicious local and international meals prepared by experts.</p>
+      </div>
+
+      <div class="box">
+        <h3>Swimming Pool</h3>
+        <p>Relax and enjoy our beautiful swimming pool area.</p>
+      </div>
+
+      <div class="box">
+        <h3>Conference Hall</h3>
+        <p>Professional meeting and conference facilities available.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <footer>
+
+    © 2026 Ubumwe Hotel | Designed By BISETSA Bonfils
+
+  </footer>
+
+</body>
+</html>
